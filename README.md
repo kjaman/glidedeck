@@ -7,6 +7,7 @@ A slide deck where cards pass softly through each other. The front card dissolve
 - Plain JavaScript, no dependencies, 7 kB gzipped
 - Six effects, or write your own in one function
 - Wrappers for React, Vue, Next.js and Laravel around the same engine
+- A [separate edition for Wix](wix/README.md) that needs no coding
 - CSS file, SCSS source and CSS variables
 - Drag, touch, keyboard, autoplay, screen readers, reduced motion, right-to-left
 
@@ -55,6 +56,10 @@ import 'glidedeck/css';
   <GlideCard image="/three.jpg" label="Third idea" />
 </GlideDeck>
 ```
+
+**Wix**
+
+Open the [slide builder](https://kjaman.github.io/glidedeck/wix/), add your pictures and text, and paste the code it makes into your Wix site. The [Wix guide](wix/README.md) shows where.
 
 ## Guides
 

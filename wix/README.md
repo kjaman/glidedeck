@@ -6,7 +6,7 @@ One file, `glidedeck-wix.js`, that adds a `<glide-deck>` element to a Wix site. 
 
 ## The easy way
 
-Open `builder.html` in a browser. Fill in your slides, watch the preview, and copy the code it makes.
+Open the [slide builder](https://kjaman.github.io/glidedeck/wix/) (the same page as `builder.html` in this folder). Fill in your slides, watch the preview, and copy the code it makes.
 
 There are two ways to put it on a site:
 
@@ -88,7 +88,7 @@ npm run build
 npm test
 ```
 
-A release is a git tag such as `wix-1.0.1`. Change the version in `wix/package.json` and in the addresses in `builder.html` and both guides. Sites keep the version in their address until it is changed there.
+A release is a git tag such as `wix-1.0.1`. Change the version in `wix/package.json` and in the addresses in `builder.html`, both guides and `docs/assets/site.js`. Sites keep the version in their address until it is changed there.
 
 ## Not tested yet
 

@@ -174,6 +174,17 @@ import 'glidedeck/css';
 </x-glidedeck::deck>
 
 @glidedeckScripts`,
+  Wix: (o) => `<!-- No coding: make this with your own slides at https://kjaman.github.io/glidedeck/wix/
+     In Wix it goes in Add Elements > Embed Code > Embed HTML. -->
+<glide-deck fit config='${JSON.stringify({
+    ...o,
+    slides: [
+      { image: 'https://kjaman.github.io/glidedeck/assets/bulb.svg', label: 'Grow a bright idea' },
+      { image: 'https://kjaman.github.io/glidedeck/assets/hourglass.svg', label: 'Take your time' },
+      { image: 'https://kjaman.github.io/glidedeck/assets/key.svg', label: 'Unlock the next step' },
+    ],
+  }, null, 2)}'></glide-deck>
+<script src="https://cdn.jsdelivr.net/gh/kjaman/glidedeck@wix-1.0.0/wix/glidedeck-wix.js"></script>`,
 };
 let current = 'HTML';
 $('#tabs').innerHTML = `${Object.keys(SAMPLES).map((name) =>
