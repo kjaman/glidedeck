@@ -1,0 +1,10 @@
+node_modules/
+vendor/
+package-lock.json
+composer.lock
+examples/*/dist/
+examples/*/.next/
+examples/scss/style.css*
+.DS_Store
+# dist/ is committed on purpose: Composer and CDN users need the built files.
+!/dist/

@@ -1,0 +1,16 @@
+/// Re-theme one deck. Only the arguments you pass are written out.
+///
+///   .my-deck { @include glidedeck.theme($card-width: 300px, $fog: #111); }
+@mixin theme($card-width: null, $card-ratio: null, $radius: null, $fog: null, $control: null, $control-bg: null) {
+  $properties: (
+    '--gd-card-w': $card-width,
+    '--gd-card-ratio': $card-ratio,
+    '--gd-radius': $radius,
+    '--gd-fog': $fog,
+    '--gd-control': $control,
+    '--gd-control-bg': $control-bg,
+  );
+  @each $name, $value in $properties {
+    @if $value != null { #{$name}: #{$value}; }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "glidedeck",
+  "version": "1.0.0",
+  "description": "A small slide deck where cards pass softly through each other. Plain JavaScript, with React, Vue, Next.js and Laravel wrappers.",
+  "keywords": ["slider", "carousel", "slideshow", "cards", "react", "vue", "nextjs", "laravel", "scss", "vanilla-js"],
+  "author": "jaman",
+  "repository": { "type": "git", "url": "git+https://github.com/kjaman/glidedeck.git" },
+  "homepage": "https://kjaman.github.io/glidedeck/",
+  "bugs": "https://github.com/kjaman/glidedeck/issues",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/glidedeck.cjs",
+  "module": "./dist/glidedeck.js",
+  "types": "./types/glidedeck.d.ts",
+  "style": "./dist/glidedeck.css",
+  "unpkg": "./dist/glidedeck.min.js",
+  "jsdelivr": "./dist/glidedeck.min.js",
+  "sideEffects": ["*.css", "*.scss", "./dist/glidedeck.min.js"],
+  "exports": {
+    ".": { "types": "./types/glidedeck.d.ts", "import": "./dist/glidedeck.js", "require": "./dist/glidedeck.cjs" },
+    "./react": { "types": "./types/react.d.ts", "default": "./dist/react.js" },
+    "./next": { "types": "./types/next.d.ts", "default": "./dist/next.js" },
+    "./vue": { "types": "./types/vue.d.ts", "default": "./dist/vue.js" },
+    "./css": "./dist/glidedeck.css",
+    "./min.css": "./dist/glidedeck.min.css",
+    "./scss": { "sass": "./scss/_index.scss", "default": "./scss/_index.scss" },
+    "./dist/*": "./dist/*",
+    "./scss/*": "./scss/*",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "scss", "types"],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "docs": "node scripts/serve.js",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "peerDependencies": { "next": ">=14", "react": ">=18", "vue": ">=3.5" },
+  "peerDependenciesMeta": { "next": { "optional": true }, "react": { "optional": true }, "vue": { "optional": true } },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.109.0",
+    "vue": "^3.5.47"
+  }
+}

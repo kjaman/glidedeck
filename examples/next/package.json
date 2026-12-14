@@ -1,0 +1,6 @@
+{
+  "name": "glidedeck-example-next",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": { "glidedeck": "file:../..", "next": "^16.0.0", "react": "^19.0.0", "react-dom": "^19.0.0" }
+}

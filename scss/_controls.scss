@@ -1,0 +1,104 @@
+@use 'config';
+
+.gd {
+  --gd-control: currentColor;
+  --gd-control-bg: color-mix(in srgb, var(--gd-control) 9%, transparent);
+}
+
+.gd__controls {
+  display: flex;
+  justify-content: center;
+  min-height: 46px; // reserved, so server-rendered pages do not shift
+  margin-top: config.$controls-gap;
+}
+
+.gd__bar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 5px;
+  border-radius: 999px;
+  color: var(--gd-control);
+  background: var(--gd-control-bg);
+}
+
+.gd__button,
+.gd__dot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+  }
+}
+
+.gd__button {
+  width: 36px;
+  height: 36px;
+  transition: background-color 0.2s, opacity 0.2s;
+
+  &:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+  &:disabled { opacity: 0.35; cursor: default; background: none; }
+}
+
+.gd__dots {
+  display: flex;
+  align-items: center;
+  padding-inline: 8px;
+}
+
+.gd__dot {
+  height: 28px;
+  min-width: 24px;
+
+  span {
+    position: relative;
+    display: block;
+    width: 8px;
+    height: 8px;
+    border-radius: 99px;
+    overflow: hidden;
+    background: color-mix(in srgb, currentColor 32%, transparent);
+    transition: width 0.5s cubic-bezier(0.3, 0, 0.1, 1), background-color 0.3s;
+  }
+
+  &:hover span { background: color-mix(in srgb, currentColor 55%, transparent); }
+
+  &[aria-current] span { width: 26px; margin-inline: 4px; background: currentColor; }
+}
+
+// While autoplay runs, the active dot fills up until the next move.
+.gd[data-playing] .gd__dot[aria-current] span {
+  background: color-mix(in srgb, currentColor 32%, transparent);
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: currentColor;
+    transform-origin: left;
+    animation: gd-fill-a var(--gd-interval) linear both;
+  }
+}
+.gd[data-playing][data-beat] .gd__dot[aria-current] span::after { animation-name: gd-fill-b; }
+.gd[data-held] .gd__dot[aria-current] span::after { animation-play-state: paused; }
+.gd:dir(rtl) .gd__dot[aria-current] span::after { transform-origin: right; }
+
+// Two identical keyframes: switching between them restarts the animation.
+@keyframes gd-fill-a { from { transform: scaleX(0); } }
+@keyframes gd-fill-b { from { transform: scaleX(0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .gd__dot span { transition: none; }
+}

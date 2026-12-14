@@ -1,0 +1,11 @@
+// npx sass --load-path=node_modules style.scss style.css
+@use 'glidedeck/scss' as glidedeck with (
+  $card-width: clamp(200px, 50cqi, 340px),
+  $fog: #f4f1ea
+);
+
+body { margin: 0; background: #f4f1ea; }
+
+.team-deck {
+  @include glidedeck.theme($card-ratio: 0.8, $radius: 24px, $control: #2348e0);
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlideDeck in plain HTML</title>
+<link rel="stylesheet" href="../../dist/glidedeck.min.css">
+<style>body { margin: 0; min-height: 100vh; display: grid; align-items: center; font-family: system-ui, sans-serif; background: #e5e8d6; }</style>
+</head>
+<body>
+<!-- No script of your own needed: data-glidedeck holds the options. -->
+<section class="gd" data-glidedeck='{"autoplay": 2600, "arrows": true}'>
+  <div class="gd__track">
+    <article class="gd__slide"><img src="../../docs/assets/bulb.svg" alt="A light bulb with a plant inside"></article>
+    <article class="gd__slide"><img src="../../docs/assets/hourglass.svg" alt="An hourglass"></article>
+    <article class="gd__slide"><img src="../../docs/assets/key.svg" alt="A blue key"></article>
+  </div>
+</section>
+<script src="../../dist/glidedeck.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 484" width="752" height="968">
+<defs>
+<linearGradient id="bg" x1=".2" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#bfe6fb"/><stop offset="0.6" stop-color="#e6f2fb"/><stop offset="1" stop-color="#f6ecf3"/></linearGradient>
+<filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<linearGradient id="k" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#79b6ff"/><stop offset="0.35" stop-color="#2f6df6"/><stop offset="0.7" stop-color="#1640c4"/><stop offset="1" stop-color="#0b2275"/></linearGradient><radialGradient id="ball" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#fff3c4"/><stop offset="0.3" stop-color="#ffcf4a"/><stop offset="0.75" stop-color="#ef8a12"/><stop offset="1" stop-color="#a84c05"/></radialGradient>
+</defs>
+<rect width="376" height="484" fill="url(#bg)"/>
+<g transform="rotate(-38 188 240)">
+<g transform="translate(26 34)" opacity=".28" filter="url(#soft)"><circle cx="112" cy="240" r="50" fill="none" stroke="#12225a" stroke-width="28"/><path d="M160 226h148v28H160z" fill="#12225a"/></g>
+<path fill="url(#k)" fill-rule="evenodd" d="M110 176c31 0 57 21 63 50h126c8 0 14 6 14 14v50c0 4-3 7-7 7h-14c-4 0-7-3-7-7v-14h-15v7c0 4-3 7-7 7h-12c-4 0-7-3-7-7v-7h-15c-4 0-6-2-6-6v-16h-50c-6 29-32 50-63 50-35 0-64-29-64-64s29-64 64-64zm0 33a31 31 0 1 0 0 62 31 31 0 0 0 0-62z"/>
+<path d="M66 216c9-17 25-26 43-27" stroke="#d7eaff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".9"/><path d="M180 234h112" stroke="#b9d7ff" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<path d="M84 257a31 31 0 0 0 52 0" stroke="#8dbcff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/></g>
+<ellipse cx="292" cy="288" rx="22" ry="6" fill="#5a3308" opacity=".3" filter="url(#glow)"/><circle cx="286" cy="266" r="19" fill="url(#ball)"/><ellipse cx="279" cy="258" rx="6" ry="4" fill="#fff" opacity=".85" transform="rotate(-35 279 258)"/>
+</svg>

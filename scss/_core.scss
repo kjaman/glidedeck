@@ -1,0 +1,84 @@
+@use 'config';
+
+.gd {
+  --gd-card-w: #{config.$card-width};
+  --gd-card-ratio: #{config.$card-ratio};
+  --gd-radius: #{config.$radius};
+  --gd-fog: #{config.$fog};
+  --gd-room: 0; // extra stage height above and below, in card widths
+
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+  overflow-x: clip;
+
+  // :where() keeps these as weak as .gd itself, so your own class can override them.
+  &:where([data-effect='shuffle']) { --gd-room: 0.14; --gd-card-w: clamp(150px, 33cqi, 320px); }
+  &:where([data-effect='fan']) { --gd-room: 0.2; --gd-card-w: clamp(120px, 33cqi, 320px); }
+  &:where([data-effect='orbit']) { --gd-room: 0.04; --gd-card-w: clamp(120px, 33cqi, 320px); }
+  &:where([data-effect='wheel']) { --gd-room: 0.26; }
+}
+
+.gd__track {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding-block: calc(var(--gd-card-w) * var(--gd-room));
+  outline: none;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+}
+
+.gd__slide {
+  position: relative;
+  grid-area: 1 / 1;
+  box-sizing: border-box;
+  width: var(--gd-card-w);
+  aspect-ratio: var(--gd-card-ratio);
+  border-radius: var(--gd-radius);
+  overflow: hidden;
+
+  // Distance fog: the engine sets --gd-depth from 0 (front) to 1 (far).
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--gd-fog);
+    opacity: var(--gd-depth, 0);
+    pointer-events: none;
+  }
+
+  > img:only-child {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.gd[data-ready] .gd__slide { will-change: transform; }
+.gd[data-ready] .gd__slide[data-state='active'] { cursor: grab; }
+.gd[data-dragging] .gd__track,
+.gd[data-dragging] .gd__slide[data-state='active'] { cursor: grabbing; }
+
+// Before the script runs (server-rendered pages) the first three slides already
+// sit where the default effect puts them, so nothing jumps.
+.gd:not([data-ready]) .gd__slide {
+  visibility: hidden;
+
+  &:nth-child(1) { visibility: visible; z-index: 3; }
+
+  &:nth-child(2) {
+    visibility: visible;
+    z-index: 2;
+    transform: translate(43.5%) scale(0.7);
+  }
+
+  &:nth-child(n + 3):last-child {
+    visibility: visible;
+    z-index: 1;
+    transform: translate(-43.5%) scale(0.7);
+  }
+}

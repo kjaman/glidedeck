@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 484" width="752" height="968">
+<defs>
+<linearGradient id="bg" x1=".2" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#d5f3e3"/><stop offset="0.55" stop-color="#f1f7e6"/><stop offset="1" stop-color="#fdeedd"/></linearGradient>
+<filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<radialGradient id="glass" cx="0.38" cy="0.3" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#eafbf3"/><stop offset="0.8" stop-color="#b9e6d5"/><stop offset="1" stop-color="#8fcdb9"/></radialGradient><linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a1c"/><stop offset="0.25" stop-color="#f4cf7c"/><stop offset="0.5" stop-color="#d99b3a"/><stop offset="0.8" stop-color="#8c5717"/><stop offset="1" stop-color="#5e380c"/></linearGradient><linearGradient id="leafA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9be15d"/><stop offset="1" stop-color="#157a3c"/></linearGradient><linearGradient id="leafB" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8f27a"/><stop offset="1" stop-color="#2b9a4a"/></linearGradient><radialGradient id="soil" cx="0.5" cy="0.1" r="0.9"><stop offset="0" stop-color="#8a5638"/><stop offset="1" stop-color="#3a1f14"/></radialGradient>
+</defs>
+<rect width="376" height="484" fill="url(#bg)"/>
+<ellipse cx="216" cy="346" rx="104" ry="12" fill="#23483a" opacity=".32" filter="url(#soft)"/>
+<path d="M188 128c-45 0-79 34-79 77 0 30 16 48 29 64 8 10 12 18 13 29h74c1-11 5-19 13-29 13-16 29-34 29-64 0-43-34-77-79-77z" fill="url(#glass)" fill-opacity=".86"/>
+<path d="M143 271c12-11 28-14 45-14s33 3 45 14c-5 8-8 16-8 27h-74c0-11-3-19-8-27z" fill="url(#soil)"/>
+<path d="M188 262c-2-24-3-44 1-70" stroke="#2c8a44" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M189 206c-5-28-26-39-51-37 1 25 20 41 51 37z" fill="url(#leafA)"/><path d="M188 205c-12-14-26-24-42-31" stroke="#0f5f2e" stroke-opacity=".4" stroke-width="2" fill="none"/>
+<path d="M189 194c3-27 22-41 48-41 1 26-17 43-48 41z" fill="url(#leafB)"/><path d="M190 193c12-15 26-25 41-34" stroke="#0f5f2e" stroke-opacity=".35" stroke-width="2" fill="none"/>
+<path d="M126 196c2-25 18-44 42-51" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".9"/>
+<path d="M248 232c5-9 7-18 7-28" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/>
+<g fill="url(#brass)"><rect x="149" y="296" width="78" height="15" rx="7.5"/><rect x="152" y="311" width="72" height="14" rx="7"/><rect x="156" y="325" width="64" height="13" rx="6.5"/></g>
+<path d="M168 338h40c-3 10-10 15-20 15s-17-5-20-15z" fill="#2a2622"/>
+<g stroke="#3b230a" stroke-opacity=".35" stroke-width="2"><path d="M152 311h72M156 325h64"/></g>
+</svg>

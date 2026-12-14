@@ -1,0 +1,15 @@
+// Compile-time settings. Override them when you load the library:
+//
+//   @use "glidedeck/scss" with ($card-width: 320px, $radius: 24px);
+//
+// Every visual one is also a CSS custom property, so it can change at run time.
+
+$card-width: clamp(190px, 52cqi, 376px) !default;
+$card-ratio: 0.777 !default; // width divided by height
+$radius: calc(var(--gd-card-w) * 0.127) !default;
+$fog: rgb(235 236 226) !default; // colour distant slides fade towards
+$controls-gap: 28px !default;
+
+// Turn parts of the stylesheet off.
+$include-card: true !default;
+$include-controls: true !default;
