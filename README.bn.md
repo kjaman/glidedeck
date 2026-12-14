@@ -1,5 +1,7 @@
 # GlideDeck
 
+[![npm](https://img.shields.io/npm/v/glidedeck)](https://www.npmjs.com/package/glidedeck) [![licence: MIT](https://img.shields.io/npm/l/glidedeck)](LICENSE)
+
 একটা স্লাইড শো, যেখানে কার্ডগুলো নরমভাবে একটা আরেকটার ভেতর দিয়ে পার হয়। সামনের কার্ড মাঝের জোড়া বরাবর মিলিয়ে যায়, আর সেখান দিয়েই পরেরটা সামনে আসে।
 
 - একদম র JavaScript, কোনো dependency নেই, gzip করলে ৭ kB
@@ -20,6 +22,14 @@
 | `laravel/` | Laravel-এর service provider, config আর Blade কম্পোনেন্ট |
 | `docs/` | ডেমো সাইট ও সব গাইড |
 | `examples/` | প্রতিটা ফ্রেমওয়ার্কের জন্য একটা করে ছোট প্রজেক্ট |
+
+## ইনস্টল
+
+```bash
+npm install glidedeck
+```
+
+প্যাকেজটা [npm-এ](https://www.npmjs.com/package/glidedeck) আছে।
 
 ## সাধারণ HTML পেজে
 

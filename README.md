@@ -1,5 +1,7 @@
 # GlideDeck
 
+[![npm](https://img.shields.io/npm/v/glidedeck)](https://www.npmjs.com/package/glidedeck) [![licence: MIT](https://img.shields.io/npm/l/glidedeck)](LICENSE)
+
 A slide deck where cards pass softly through each other. The front card dissolves along one seam while the next one comes through it.
 
 - Plain JavaScript, no dependencies, 7 kB gzipped
@@ -8,7 +10,7 @@ A slide deck where cards pass softly through each other. The front card dissolve
 - CSS file, SCSS source and CSS variables
 - Drag, touch, keyboard, autoplay, screen readers, reduced motion, right-to-left
 
-[বাংলা](README.bn.md) · [Demo](https://kjaman.github.io/glidedeck/), or open `docs/index.html`
+[বাংলা](README.bn.md) · [npm](https://www.npmjs.com/package/glidedeck) · [Demo](https://kjaman.github.io/glidedeck/), or open `docs/index.html`
 
 ## Quick start
 
