@@ -66,6 +66,7 @@ import 'glidedeck/css';
 | [Next.js](docs/nextjs.md) | Server Components, `next/image` |
 | [Vue](docs/vue.md) | Props, events, Nuxt |
 | [Laravel](docs/laravel.md) | Blade components, config, Livewire |
+| [Wix](wix/README.md) | Separate edition: a no-code builder, Custom Element and Embed HTML |
 | [Options, methods, events](docs/options.md) | Full reference |
 | [Effects](docs/effects.md) | The six effects and how to write one |
 

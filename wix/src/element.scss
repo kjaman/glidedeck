@@ -1,0 +1,42 @@
+@use '../../scss';
+
+:host {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding-block: var(--gdw-padding, 24px);
+  overflow-x: clip;
+}
+:host([hidden]) { display: none; }
+
+// The engine's own card widths, named so that `fit` can cap them.
+.gd {
+  --gdw-size: clamp(190px, 52cqi, 376px);
+  --gd-card-w: var(--gdw-card, var(--gdw-size));
+
+  &[data-effect='shuffle'] { --gdw-size: clamp(150px, 33cqi, 320px); }
+  &[data-effect='fan'],
+  &[data-effect='orbit'] { --gdw-size: clamp(120px, 33cqi, 320px); }
+}
+
+// Inside Embed HTML the frame has a fixed height: shrink the card to fit it.
+:host([fit]) {
+  display: grid;
+  align-items: center;
+  min-height: 100vh;
+  padding-block: 12px;
+
+  .gd {
+    --gd-card-w: min(
+      var(--gdw-card, var(--gdw-size)),
+      (100vh - var(--gdw-chrome, 98px)) / (1 / var(--gd-card-ratio) + 2 * var(--gd-room))
+    );
+  }
+}
+
+.gd-card__label { color: inherit; text-decoration: none; }
+a.gd-card__label:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+a.gd-card__label:focus-visible,
+.link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.link { color: inherit; font-weight: 600; text-underline-offset: 0.2em; }
+.gd-card__panel p { margin: 0 0 0.8em; white-space: pre-line; overflow-wrap: anywhere; }

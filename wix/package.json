@@ -1,0 +1,12 @@
+{
+  "name": "glidedeck-wix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GlideDeck for Wix: one file that registers the <glide-deck> custom element.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test test/*.test.js"
+  }
+}
