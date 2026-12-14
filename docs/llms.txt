@@ -1,0 +1,27 @@
+# GlideDeck
+
+> A free JavaScript card slider and carousel with six effects, touch, autoplay and no dependencies. For HTML, React, Vue, Next.js, Laravel and Wix. MIT licence, 7 kB gzipped.
+
+Install with `npm install glidedeck` (HTML, React, Vue, Next.js) or `composer require glidedeck/laravel` (Laravel). Wix has a separate edition with a slide builder that needs no coding.
+
+Effects: pass, shuffle, fan, orbit, strip, wheel. Includes drag and touch, keyboard, autoplay with a pause button, screen reader labels, reduced motion and right-to-left pages.
+
+## Guides
+
+- [HTML and JavaScript](https://kjaman.github.io/glidedeck/javascript.md): Add a touch-friendly card slider to any HTML page with one CSS file, one script and no dependencies.
+- [React](https://kjaman.github.io/glidedeck/react.md): Use GlideDeck as a React carousel component: install, props, ref, events and TypeScript.
+- [Next.js](https://kjaman.github.io/glidedeck/nextjs.md): Use the GlideDeck carousel in Next.js with Server Components and next/image.
+- [Vue](https://kjaman.github.io/glidedeck/vue.md): Use GlideDeck as a Vue 3 carousel component: props, events, template ref and Nuxt setup.
+- [Laravel](https://kjaman.github.io/glidedeck/laravel.md): Add a card slider to Laravel with Blade components: Composer install, assets, config and Livewire notes.
+- [CSS and SCSS](https://kjaman.github.io/glidedeck/styling.md): Every CSS variable, SCSS setting and the theme mixin of the GlideDeck slider.
+- [Options, methods, events](https://kjaman.github.io/glidedeck/options.md): Full reference of GlideDeck options, methods and events, with autoplay, loop, drag, keyboard and labels.
+- [Effects](https://kjaman.github.io/glidedeck/effects.md): The six GlideDeck slider effects (pass, shuffle, fan, orbit, strip, wheel) and how to write one as a function.
+- [Wix](https://raw.githubusercontent.com/kjaman/glidedeck/main/wix/README.md): Custom Element, Embed HTML and Velo.
+
+## Links
+
+- [Demo](https://kjaman.github.io/glidedeck/)
+- [Slide builder for Wix](https://kjaman.github.io/glidedeck/wix/)
+- [Source](https://github.com/kjaman/glidedeck)
+- [npm](https://www.npmjs.com/package/glidedeck)
+- [Packagist](https://packagist.org/packages/glidedeck/laravel)

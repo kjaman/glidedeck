@@ -1,8 +1,8 @@
 {
   "name": "glidedeck",
   "version": "1.0.0",
-  "description": "A small slide deck where cards pass softly through each other. Plain JavaScript, with React, Vue, Next.js and Laravel wrappers.",
-  "keywords": ["slider", "carousel", "slideshow", "cards", "react", "vue", "nextjs", "laravel", "scss", "vanilla-js"],
+  "description": "JavaScript card slider and carousel where cards pass softly through each other. No dependencies, with React, Vue, Next.js and Laravel wrappers.",
+  "keywords": ["slider", "carousel", "slideshow", "cards", "react", "vue", "nextjs", "laravel", "scss", "vanilla-js", "react-carousel", "vue-carousel", "card-slider", "touch", "accessible"],
   "author": "jaman",
   "repository": { "type": "git", "url": "git+https://github.com/kjaman/glidedeck.git" },
   "homepage": "https://kjaman.github.io/glidedeck/",

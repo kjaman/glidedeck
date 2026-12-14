@@ -1,0 +1,24 @@
+# GitHub Pages settings. Titles and descriptions live here so the guides stay plain Markdown.
+title: GlideDeck
+description: "A free JavaScript card slider and carousel with six effects, touch, autoplay and no dependencies. For HTML, React, Vue, Next.js, Laravel and Wix."
+theme: jekyll-theme-primer
+image: /assets/share.png
+defaults:
+  - scope: { path: "" }
+    values: { image: /assets/share.png }
+  - scope: { path: "javascript.md" }
+    values: { title: "JavaScript card slider for plain HTML", description: "Add a touch-friendly card slider to any HTML page with one CSS file, one script and no dependencies." }
+  - scope: { path: "react.md" }
+    values: { title: "React card slider and carousel component", description: "Use GlideDeck as a React carousel component: install, props, ref, events and TypeScript." }
+  - scope: { path: "nextjs.md" }
+    values: { title: "Next.js carousel component for the App Router", description: "Use the GlideDeck carousel in Next.js with Server Components and next/image." }
+  - scope: { path: "vue.md" }
+    values: { title: "Vue 3 card slider and carousel component", description: "Use GlideDeck as a Vue 3 carousel component: props, events, template ref and Nuxt setup." }
+  - scope: { path: "laravel.md" }
+    values: { title: "Laravel Blade slider component", description: "Add a card slider to Laravel with Blade components: Composer install, assets, config and Livewire notes." }
+  - scope: { path: "styling.md" }
+    values: { title: "Style the slider with CSS and SCSS", description: "Every CSS variable, SCSS setting and the theme mixin of the GlideDeck slider." }
+  - scope: { path: "options.md" }
+    values: { title: "Slider options, methods and events", description: "Full reference of GlideDeck options, methods and events, with autoplay, loop, drag, keyboard and labels." }
+  - scope: { path: "effects.md" }
+    values: { title: "Slider effects and how to write your own", description: "The six GlideDeck slider effects (pass, shuffle, fan, orbit, strip, wheel) and how to write one as a function." }

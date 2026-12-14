@@ -3,8 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GlideDeck: a slide deck where cards pass through each other</title>
-<meta name="description" content="A small, dependency-free JavaScript slide deck with six motions. Works with plain HTML, SCSS, React, Vue, Next.js, Laravel and Wix.">
+<title>GlideDeck: JavaScript card slider for React, Vue, Laravel and Wix</title>
+<meta name="description" content="A free JavaScript card slider and carousel with six effects, touch, autoplay and no dependencies. For HTML, React, Vue, Next.js, Laravel and Wix.">
+<link rel="canonical" href="https://kjaman.github.io/glidedeck/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlideDeck">
+<meta property="og:title" content="GlideDeck: JavaScript card slider for React, Vue, Laravel and Wix">
+<meta property="og:description" content="A free JavaScript card slider and carousel with six effects, touch, autoplay and no dependencies. For HTML, React, Vue, Next.js, Laravel and Wix.">
+<meta property="og:url" content="https://kjaman.github.io/glidedeck/">
+<meta property="og:image" content="https://kjaman.github.io/glidedeck/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three illustrated cards from the GlideDeck slider">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" title="Summary for AI tools" href="llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "GlideDeck", "description": "A free JavaScript card slider and carousel with six effects, touch, autoplay and no dependencies. For HTML, React, Vue, Next.js, Laravel and Wix.", "url": "https://kjaman.github.io/glidedeck/", "image": "https://kjaman.github.io/glidedeck/assets/share.png", "codeRepository": "https://github.com/kjaman/glidedeck", "programmingLanguage": "JavaScript", "license": "https://opensource.org/license/mit", "author": {"@type": "Person", "name": "jaman", "url": "https://github.com/kjaman"}, "sameAs": ["https://www.npmjs.com/package/glidedeck", "https://packagist.org/packages/glidedeck/laravel"]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='8' width='14' height='17' rx='4.500' fill='%23f2643a'/%3E%3Crect x='16' y='8' width='14' height='17' rx='4.500' fill='%23ffcb3d'/%3E%3Crect x='8' y='4' width='16' height='24' rx='5' fill='%232348e0'/%3E%3C/svg%3E">
 <script>
   try { document.documentElement.dataset.theme = localStorage.getItem('gd-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch { document.documentElement.dataset.theme = 'light'; }
@@ -25,6 +38,7 @@
     <a href="#options">Options</a>
     <a href="#methods">Methods</a>
     <a href="#own-effect">Own effect</a>
+    <a href="#guides">Guides</a>
   </nav>
   <button class="icon-button" id="theme" type="button" aria-label="Switch between light and dark">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
@@ -35,7 +49,7 @@
   <section class="hero">
     <div class="hero__copy">
       <h1>Cards that pass through each other</h1>
-      <p>A slide deck in plain JavaScript. The front card dissolves along one soft seam while the next one comes through. 7 kB gzipped, no dependencies.</p>
+      <p>A card slider and carousel in plain JavaScript. The front card dissolves along one soft seam while the next one comes through. 7 kB gzipped, no dependencies.</p>
       <button class="copy" type="button" data-copy="npm install glidedeck">npm install glidedeck <span>Copy</span></button>
     </div>
     <div class="stage"><div id="hero"></div></div>
@@ -176,6 +190,23 @@ new GlideDeck('#deck', { effect: drop });</code></pre>
         <li>With reduced motion switched on, moves are instant and autoplay waits for the play button.</li>
         <li>Autoplay also holds on hover, on keyboard focus, off screen and in a background tab.</li>
         <li>Right-to-left pages mirror by themselves.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ref" id="guides">
+    <div class="head"><h2>Guides</h2><p>The same slider for each framework, free under the MIT licence.</p></div>
+    <div>
+      <ul>
+        <li><a href="https://kjaman.github.io/glidedeck/javascript.html">HTML and JavaScript</a>: Add a touch-friendly card slider to any HTML page with one CSS file, one script and no dependencies.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/react.html">React</a>: Use GlideDeck as a React carousel component: install, props, ref, events and TypeScript.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/nextjs.html">Next.js</a>: Use the GlideDeck carousel in Next.js with Server Components and next/image.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/vue.html">Vue</a>: Use GlideDeck as a Vue 3 carousel component: props, events, template ref and Nuxt setup.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/laravel.html">Laravel</a>: Add a card slider to Laravel with Blade components: Composer install, assets, config and Livewire notes.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/styling.html">CSS and SCSS</a>: Every CSS variable, SCSS setting and the theme mixin of the GlideDeck slider.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/options.html">Options, methods, events</a>: Full reference of GlideDeck options, methods and events, with autoplay, loop, drag, keyboard and labels.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/effects.html">Effects</a>: The six GlideDeck slider effects (pass, shuffle, fan, orbit, strip, wheel) and how to write one as a function.</li>
+        <li><a href="https://kjaman.github.io/glidedeck/wix/">Wix</a>: Make a slider for a Wix site without coding.</li>
       </ul>
     </div>
   </section>
